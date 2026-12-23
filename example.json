@@ -1,0 +1,33 @@
+{
+  "old": [
+    {
+      "id": "Revenue",
+      "unit": "INR",
+      "period_type": "duration",
+      "sign": "credit"
+    },
+    {
+      "id": "Assets",
+      "unit": "INR",
+      "period_type": "instant",
+      "sign": "credit"
+    }
+  ],
+  "new": [
+    {
+      "id": "RevenueNet",
+      "unit": "INR",
+      "period_type": "duration",
+      "sign": "credit"
+    },
+    {
+      "id": "Assets",
+      "unit": "USD",
+      "period_type": "instant",
+      "sign": "credit"
+    }
+  ],
+  "renames": {
+    "Revenue": "RevenueNet"
+  }
+}
